@@ -1,6 +1,6 @@
 cask "vhs-dev-tools-desktop" do
   version "1.0.5"
-  sha256 :no_check # TODO: replace with the real sha256 after the first GitHub release upload
+  sha256 "516e067f6e5f38d7084e6743777842b306c2a55c5311294f615d15cb6de828a6"
 
   url "https://github.com/Vihat-Software/dev-tools-desktop/releases/download/v#{version}/dev-tools-desktop-macos-arm64-zip.zip"
   name "Dev Tools"
