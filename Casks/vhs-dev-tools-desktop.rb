@@ -1,6 +1,6 @@
 cask "vhs-dev-tools-desktop" do
-  version "1.1.2"
-  sha256 "57a724b05e5a827045496930edbdc0b921b1610500a8e491dab4021986bca266"
+  version "1.1.3"
+  sha256 "12f16b1eb76f70b2d8c6ab392935e877a333a7d16162677cec1c5e76ffe91253"
 
   url "https://github.com/Vihat-Software/dev-tools-desktop/releases/download/v#{version}/dev-tools-desktop-macos-arm64-zip.zip"
   name "Dev Tools"
