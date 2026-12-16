@@ -1,8 +1,11 @@
-# dev-tools-desktop (Homebrew tap)
+# Dev Tools — Desktop App
 
-Homebrew tap + release host for [Dev Tools](https://github.com/Vihat-Software/dev-tools-desktop), [Vihat Software](https://vihatsoftware.com)'s
-menu-bar desktop tray app (see the main `dev-tools-extension` repo's `DESKTOP.md`
-for how the app itself is built).
+A macOS menu-bar / tray app: paste anything into the popup and get an instant preview, without a browser tab open. Everything runs locally. Desktop companion to the [Dev Tools browser extension](https://github.com/Vihat-Software/dev-tools-browser). Also the Homebrew tap and release host for the app.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/intro-desktop-dark.png">
+  <img src="images/intro-desktop-light.png" alt="Dev Tools desktop tray app" width="720">
+</picture>
 
 ## Install
 
@@ -11,43 +14,32 @@ brew tap Vihat-Software/dev-tools-desktop https://github.com/Vihat-Software/dev-
 brew install --cask vhs-dev-tools-desktop
 ```
 
-> This repo isn't named `homebrew-<something>`, so the short form
-> `brew tap Vihat-Software/dev-tools-desktop` alone won't resolve — pass the
-> full URL as shown above (or rename this repo to `homebrew-dev-tools-desktop`
-> later to enable the short form).
+> This repo isn't named `homebrew-<something>`, so the short form `brew tap Vihat-Software/dev-tools-desktop` alone won't resolve — pass the full URL as shown above.
 
-**Not signed/notarized yet.** First launch will trigger Gatekeeper's
-"cannot be opened because the developer cannot be verified" warning. Either
-right-click the app in Finder → Open once, or run:
+**Not signed/notarized yet.** First launch will trigger Gatekeeper's "cannot be opened because the developer cannot be verified" warning. Either right-click the app in Finder → Open once, or run:
 
 ```bash
 xattr -cr "/Applications/Dev Tools.app"
 ```
 
-## Cutting a new release
+## Features
 
-Fully automated from the `dev-tools-extension` repo (source code for the app itself
-lives there and is never pushed here — this repo only ever receives the built
-`.zip` as a GitHub release asset, plus the one-line cask bump):
+- **Popup auto-detect** — paste a JWT, date/epoch, CSS color or gradient, URL, cron expression, regex, Base64, URI-encoded string, data URI, SVG, Basic Auth header, cookie string, Flatted JSON, TLV (EMVCo/VietQR), VOIP dial string / SIP message / SDP, PBX event headers, UUID, magnet link, cURL command, or text with invisible characters, and get a dedicated preview.
+- **Quick actions** — `Date.now()`, UUID v4/v7, random color.
+- **Lives in the tray** — click the icon for a borderless popup anchored right there; no dock icon or window chrome.
+- **Settings** — theme, monochrome/color tray icon, launch at login.
 
-```bash
-bash release-desktop.sh --brew
-```
+Not included in the desktop build (browser-only, see the extension): raw-file viewers, standalone tools, right-click context menu, Saved/Shared Files, tech-stack scanning, 60+ color themes.
 
-Requires the `gh` CLI, authenticated (`brew install gh && gh auth login`), and a
-local clone of this repo — defaults to `../dev-tools-desktop` next to
-`dev-tools-extension`, cloned automatically on first run if missing (override
-with `TAP_REPO_PATH`). It builds the app, zips it, creates/updates the GitHub
-release tagged `v<version>` with that zip attached, then bumps `version`/`sha256`
-in `Casks/vhs-dev-tools-desktop.rb` here and pushes.
+## Screenshots
 
-To sanity-check the formula manually after a run:
+| JWT                                                                                | Date                                                                                    | Regex                                                                                   |
+| ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| <img src="screenshots/desktop/dark/002-popup-jwt.png" width="240" alt="JWT decode">    | <img src="screenshots/desktop/dark/007-popup-detect-date.png" width="240" alt="Date">       | <img src="screenshots/desktop/dark/009-popup-detect-regex.png" width="240" alt="Regex">     |
 
-```bash
-brew audit --cask Casks/vhs-dev-tools-desktop.rb
-brew style --cask Casks/vhs-dev-tools-desktop.rb
-brew install --cask ./Casks/vhs-dev-tools-desktop.rb
-```
+## Releases & changelog
+
+See [CHANGELOG.md](CHANGELOG.md). The app's source lives in a private repo; this repo only receives built `.zip` release assets, the Homebrew cask, and these docs.
 
 ## License
 
