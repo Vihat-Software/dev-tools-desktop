@@ -25,6 +25,7 @@ xattr -cr "/Applications/Dev Tools.app"
 ## Features
 
 - **Popup auto-detect** — paste a JWT, date/epoch, CSS color or gradient, URL, cron expression, regex, Base64, URI-encoded string, data URI, SVG, Basic Auth header, cookie string, Flatted JSON, TLV (EMVCo/VietQR), VOIP dial string / SIP message / SDP, PBX event headers, UUID, magnet link, cURL command, or text with invisible characters, and get a dedicated preview.
+- **2FA codes** — save authenticator keys (QR import/share, optional PIN lock) and see live one-time codes; click to copy. Pasting an `otpauth-migration://` link saves its keys.
 - **Quick actions** — `Date.now()`, UUID v4/v7, random color.
 - **Lives in the tray** — click the icon for a borderless popup anchored right there; no dock icon or window chrome.
 - **Settings** — theme, monochrome/color tray icon, launch at login.
@@ -33,9 +34,9 @@ Not included in the desktop build (browser-only, see the extension): raw-file vi
 
 ## Screenshots
 
-| JWT                                                                                | Date                                                                                    | Regex                                                                                   |
-| ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| <img src="screenshots/desktop/dark/002-popup-jwt.png" width="240" alt="JWT decode">    | <img src="screenshots/desktop/dark/009-popup-detect-date.png" width="240" alt="Date">       | <img src="screenshots/desktop/dark/011-popup-detect-regex.png" width="240" alt="Regex">     |
+| JWT                                                                             | Date                                                                              | Regex                                                                               |
+| ------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| <img src="screenshots/desktop/dark/002-popup-jwt.png" width="240" alt="JWT decode"> | <img src="screenshots/desktop/dark/009-popup-detect-date.png" width="240" alt="Date"> | <img src="screenshots/desktop/dark/011-popup-detect-regex.png" width="240" alt="Regex"> |
 
 ## Releases & changelog
 
