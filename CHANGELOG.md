@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.0]
+
+### Added
+
+- 2FA codes: a new header dialog that keeps your authenticator keys and shows their live one-time codes (click to copy).
+- Add keys by dropping or choosing a QR image from an authenticator export, or by typing a key or `otpauth://` link.
+- Optional PIN lock that encrypts the saved keys, with a shuffled number pad that unlocks as soon as the PIN length is entered.
+- Edit mode to drag keys into order or remove them, and a share mode that turns selected keys into a QR code you can copy or download.
+- Pasting an `otpauth-migration://` link into the popup input opens the 2FA dialog and saves its keys.
+- Keys are stored on this device.
+
 ## [1.3.3]
 
 ### Changed

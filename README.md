@@ -35,7 +35,7 @@ Not included in the desktop build (browser-only, see the extension): raw-file vi
 
 | JWT                                                                                | Date                                                                                    | Regex                                                                                   |
 | ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| <img src="screenshots/desktop/dark/002-popup-jwt.png" width="240" alt="JWT decode">    | <img src="screenshots/desktop/dark/007-popup-detect-date.png" width="240" alt="Date">       | <img src="screenshots/desktop/dark/009-popup-detect-regex.png" width="240" alt="Regex">     |
+| <img src="screenshots/desktop/dark/002-popup-jwt.png" width="240" alt="JWT decode">    | <img src="screenshots/desktop/dark/009-popup-detect-date.png" width="240" alt="Date">       | <img src="screenshots/desktop/dark/011-popup-detect-regex.png" width="240" alt="Regex">     |
 
 ## Releases & changelog
 
